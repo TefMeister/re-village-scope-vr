@@ -2,6 +2,12 @@
 
 **Resident Evil Village — VR sniper scope** — a flat-to-VR modding project.
 
+## Where it stands
+
+<!-- where it stands: copied by Lanes from the front page's row; change the row, not this line -->
+**Newest (2026-10-14):** Finished: v1.1.5 released on GitHub on 2026-10-14 — the scope works as it should.
+<!-- /where it stands -->
+
 📦 **Finished.** The current version is **v1.1.5** (2026-10-10, confirmed in play: the scope works as it should). Download it from the [Releases page](https://github.com/TefMeister/re-village-scope-vr/releases/latest) (released 2026-10-14). It is also on [Nexus Mods](https://www.nexusmods.com/residentevilvillage/mods/827).
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
