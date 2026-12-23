@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-21 — CHECK-IN.** Nothing new for the scope (v1.1.5, done): REFramework nightlies 01439 to 01441 (a script-reset fix, a DD2 exit-crash fix, a start-up deadlock fix in kananlib) are on master only, `pd-upscaler` still unchanged since 2026-10-11; no new public Village VR mod (one web search).
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. REFramework moved to nightly 01481; **01476 fixes a picture description that had expired before the headset reads it**, a fault every older nightly and the `pd-upscaler` branch carry: see [the Village topic](https://github.com/TefMeister/visceral-re8-vr/blob/main/external-research/topics/2026-12-23-reframework-hands-the-headset-a-dead-picture-description-fixed-in-01476.md). Nothing new for the scope itself.
+
+_Previous: **Last `/gr` pass: 2026-11-21 — CHECK-IN.** Nothing new for the scope (v1.1.5, done): REFramework nightlies 01439 to 01441 (a script-reset fix, a DD2 exit-crash fix, a start-up deadlock fix in kananlib) are on master only, `pd-upscaler` still unchanged since 2026-10-11; no new public Village VR mod (one web search)._
 
 _Previous: **Last `/gr` pass: 2026-11-01 (estate sweep) — CHECK-IN.** REFramework check: as for visceral-re8-vr (the #1853 hook fix is on master only, not pd-upscaler); nothing else new._
 
